@@ -1,0 +1,11 @@
+# Render Blueprint — Morse Code Translator (static site, no build step)
+services:
+  - type: web
+    name: morse-code-translator
+    runtime: static
+    buildCommand: "echo no build needed"
+    staticPublishPath: ./
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
